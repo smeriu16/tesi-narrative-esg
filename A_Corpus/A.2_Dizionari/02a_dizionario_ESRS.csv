@@ -1,0 +1,171 @@
+esrs,pilastro,termine,nota
+E1,E,climate crisis,
+E1,E,climate emergency,
+E1,E,global warming,
+E1,E,carbon emissions,
+E1,E,carbon dioxide,
+E1,E,CO2,
+E1,E,emissions,
+E1,E,net zero,
+E1,E,carbon neutral,
+E1,E,carbon offsets,
+E1,E,greenhouse gas,
+E1,E,renewable,
+E1,E,diesel generators,Tabella 2.5: carburanti e generatori sui set
+E1,E,green production,produzione audiovisiva sostenibile
+E1,E,sustainable production,
+E1,E,energy use,
+E1,E,energy consumption,
+E1,E,data centres,Tabella 2.5: data center e streaming
+E1,E,data centers,
+E1,E,climate activists,
+E1,E,climate protesters,
+E5,E,single-use,
+E5,E,plastic,
+E5,E,plastics,
+E5,E,landfill,
+E5,E,recycled,
+E5,E,reuse,
+E5,E,upcycling,
+E5,E,e-waste,obsolescenza delle apparecchiature
+S1,S,working conditions,
+S1,S,working hours,
+S1,S,long hours,
+S1,S,overtime,
+S1,S,on-set safety,Tabella 2.5: salute e sicurezza
+S1,S,safety on set,
+S1,S,pay gap,divario retributivo
+S1,S,equal pay,
+S1,S,wages,
+S1,S,pay cuts,
+S1,S,layoffs,
+S1,S,job cuts,
+S1,S,redundancies,
+S1,S,harassment,molestie
+S1,S,sexual misconduct,
+S1,S,sexual assault,
+S1,S,MeToo,
+S1,S,Time's Up,
+S1,S,bullying,
+S1,S,toxic workplace,
+S1,S,workplace culture,
+S1,S,discrimination,
+S1,S,diversity,diversità interna
+S1,S,inclusion,
+S1,S,workers,
+S1,S,trade union,
+S1,S,labor union,
+S1,S,labour union,
+S1,S,unionise,
+S1,S,unionize,
+S1,S,on strike,
+S1,S,strike action,
+S2,S,writers' strike,Tabella 2.5: freelance e troupe (lavoro su progetto). Fino al 24/10 era S1
+S2,S,actors' strike,Tabella 2.5: freelance e troupe (lavoro su progetto). Fino al 24/10 era S1
+S2,S,Hollywood strike,Tabella 2.5: freelance e troupe (lavoro su progetto). Fino al 24/10 era S1
+S2,S,striking writers,Tabella 2.5: freelance e troupe (lavoro su progetto). Fino al 24/10 era S1
+S2,S,striking actors,Tabella 2.5: freelance e troupe (lavoro su progetto). Fino al 24/10 era S1
+S1,S,picket line,
+S1,S,walkout,
+S1,S,collective bargaining,
+S2,S,WGA,"sindacato degli sceneggiatori; Tabella 2.5: freelance e troupe (lavoro su progetto). Fino al 24/10 era S1"
+S2,S,Writers Guild,Tabella 2.5: freelance e troupe (lavoro su progetto). Fino al 24/10 era S1
+S2,S,SAG-AFTRA,"sindacato degli attori; Tabella 2.5: freelance e troupe (lavoro su progetto). Fino al 24/10 era S1"
+S2,S,Screen Actors Guild,Tabella 2.5: freelance e troupe (lavoro su progetto). Fino al 24/10 era S1
+S2,S,IATSE,"sindacato delle troupe; Tabella 2.5: freelance e troupe (lavoro su progetto). Fino al 24/10 era S1"
+S2,S,Bectu,"sindacato britannico dello spettacolo; Tabella 2.5: freelance e troupe (lavoro su progetto). Fino al 24/10 era S1"
+S1,S,mental health,
+S1,S,burnout,
+S1,S,gender,parità e divario di genere
+S1,S,glass ceiling,
+S1,S,misconduct,
+S2,S,freelancers,Tabella 2.5: freelance e troupe
+S2,S,crew members,
+S2,S,film crews,
+S2,S,VFX workers,effetti visivi
+S2,S,VFX artists,
+S2,S,visual effects workers,
+S2,S,subcontractors,
+S2,S,supply chain,
+S2,S,outsourcing,
+S2,S,artificial intelligence,Tabella 2.5: uso dell'intelligenza artificiale
+S2,S,generative AI,
+S2,S,AI-generated,
+S2,S,digital replicas,tema dello sciopero del 2023
+S3,S,local communities,Tabella 2.5: territori delle riprese
+S3,S,local residents,
+S3,S,filming locations,
+S3,S,tax incentives,incentivi territoriali
+S3,S,tax credits,
+S3,S,film commission,
+S3,S,gentrification,
+S4,S,representation,Tabella 2.5: rappresentazione on-screen
+S4,S,underrepresented,
+S4,S,stereotypes,
+S4,S,stereotyping,
+S4,S,accessibility,
+S4,S,audio description,
+S4,S,disability,
+S4,S,disabled,
+S4,S,age ratings,
+S4,S,parental controls,
+S4,S,child safety,
+S4,S,privacy,
+S4,S,data protection,
+S4,S,misinformation,
+S4,S,disinformation,
+S4,S,content moderation,
+S4,S,censorship,responsabilità editoriale
+S4,S,censored,
+S4,S,hate speech,
+S4,S,racism,
+S4,S,racist,
+S4,S,antisemitism,
+S4,S,homophobia,
+S4,S,homophobic,
+S4,S,transphobia,
+S4,S,transphobic,
+S4,S,LGBTQ,
+S4,S,LGBT,
+S4,S,whitewashing,
+S4,S,cultural appropriation,
+S4,S,harmful content,
+S4,S,self-harm,
+S4,S,transgender,rappresentazione LGBTQ
+S4,S,trans people,
+S4,S,trans characters,
+S4,S,gay,
+S4,S,queer,
+S4,S,women directors,rappresentazione dietro la macchina da presa
+S4,S,female directors,
+S4,S,suicide prevention,"al posto di «suicide», che prendeva anche Suicide Squad"
+S4,S,teen suicide,
+G1,G,whistleblower,Tabella 2.5: gestione delle segnalazioni
+G1,G,political donations,donazioni politiche
+G1,G,campaign donations,
+G1,G,lobbying,
+G1,G,lobbyists,
+G1,G,bribery,
+G1,G,corruption,
+G1,G,antitrust,
+G1,G,monopoly,
+G1,G,activist investor,
+G1,G,proxy fight,
+G1,G,board of directors,
+G1,G,boardroom,
+G1,G,executive pay,
+G1,G,CEO pay,
+G1,G,pay package,
+G1,G,golden parachute,
+G1,G,governance,
+G1,G,Don't Say Gay,rapporti con i governi (Disney e la Florida)
+G1,G,tax avoidance,
+G1,G,tax havens,
+G1,G,data breach,
+G1,G,inappropriate conduct,condotta dei dirigenti
+G1,G,inappropriate behavior,
+G1,G,inappropriate behaviour,
+G1,G,inappropriate relationship,
+G1,G,shareholder lawsuit,"al posto di «shareholders», che prendeva ogni notizia di fusione"
+G1,G,shareholder revolt,
+G1,G,shareholder rebellion,
